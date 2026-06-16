@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delmon Dental Center | Luxury Dental Care in Bahrain</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        royal: '#1e3a8a',
+                        slate: '#0f172a',
+                        gold: '#d4af37',
+                        mint: '#10b981',
+                        pearl: '#f8fafc',
+                    },
+                    boxShadow: {
+                        'glass': '0 8px 32px 0 rgba(31, 38, 135, 0.07)',
+                        '3d': '0 20px 40px -10px rgba(0,0,0,0.2), 0 0 20px rgba(16, 185, 129, 0.1)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Utilities */
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+
+        .glass-dark {
+            background: rgba(15, 23, 42, 0.7);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .text-gradient {
+            background: linear-gradient(to right, #1e3a8a, #10b981);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* 3D Floating Animation */
+        @keyframes float {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-15px) rotate(2deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes pulse-glow {
+            0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.4); }
+            70% { box-shadow: 0 0 0 20px rgba(16, 185, 129, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+        }
+        .animate-glow {
+            animation: pulse-glow 2s infinite;
+        }
+    </style>
+</head>
+<body class="bg-pearl text-slate overflow-x-hidden antialiased">
+
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-4">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 flex justify-between items-center">
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-royal to-mint flex items-center justify-center text-white shadow-lg group-hover:shadow-mint/50 transition duration-300">
+                    <i class="fa-solid fa-tooth text-xl"></i>
+                </div>
+                <div>
+                    <h1 class="font-serif font-bold text-xl tracking-wide text-slate leading-tight">Delmon</h1>
+                    <p class="text-[10px] uppercase tracking-[0.2em] text-gray-500 font-semibold">Dental Center</p>
+                </div>
+            </a>
+
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#services" class="text-sm font-medium text-gray-600 hover:text-royal transition duration-300">Expertise</a>
+                <a href="#technology" class="text-sm font-medium text-gray-600 hover:text-royal transition duration-300">Technology</a>
+                <a href="#reviews" class="text-sm font-medium text-gray-600 hover:text-royal transition duration-300">Testimonials</a>
+            </div>
+
+            <div class="hidden sm:block">
+                <a href="#contact" class="px-6 py-2.5 rounded-full bg-slate text-white text-sm font-medium hover:bg-royal transition duration-300 shadow-lg shadow-slate/30 flex items-center gap-2">
+                    Book Appointment <i class="fa-solid fa-arrow-right text-xs"></i>
+                </a>
+            </div>
+
+            <button class="md:hidden text-slate text-2xl">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden min-h-screen flex items-center">
+        <div class="absolute top-0 right-0 w-[800px] h-[800px] bg-gradient-to-b from-blue-50 to-emerald-50 rounded-full blur-3xl opacity-50 -translate-y-1/4 translate-x-1/4 -z-10"></div>
+        <div class="absolute bottom-0 left-0 w-[600px] h-[600px] bg-gradient-to-tr from-slate-100 to-blue-50 rounded-full blur-3xl opacity-60 translate-y-1/4 -translate-x-1/4 -z-10"></div>
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 w-full">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                
+                <div data-aos="fade-right" data-aos-duration="1000">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white shadow-sm border border-gray-100 mb-6">
+                        <span class="flex h-2 w-2 relative">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-mint opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-mint"></span>
+                        </span>
+                        <span class="text-xs font-semibold text-gray-600 uppercase tracking-wider">Accepting New Patients</span>
+                    </div>
+                    
+                    <h2 class="text-5xl lg:text-7xl font-serif font-bold leading-[1.1] mb-6 text-slate">
+                        The Art of a <br>
+                        <span class="text-gradient">Perfect Smile</span>
+                    </h2>
+                    
+                    <p class="text-lg text-gray-600 mb-8 max-w-lg leading-relaxed">
+                        Experience world-class dentistry in Al Maqsha, Bahrain. Delmon Dental Center combines cutting-edge AI technology with luxurious care to craft your ultimate smile.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#contact" class="px-8 py-4 rounded-full bg-royal text-white font-medium text-center hover:bg-slate transition duration-300 shadow-xl shadow-royal/30 flex justify-center items-center gap-2">
+                            Reserve Your Visit
+                        </a>
+                        <a href="#services" class="px-8 py-4 rounded-full bg-white text-slate font-medium text-center hover:bg-gray-50 transition duration-300 shadow-sm border border-gray-200 flex justify-center items-center gap-2">
+                            <i class="fa-solid fa-play text-royal"></i> View Treatments
+                        </a>
+                    </div>
+                </div>
+
+                <div class="relative w-full h-[500px]" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="200">
+                    <div class="absolute inset-0 bg-gradient-to-br from-slate to-royal rounded-[2.5rem] shadow-3d animate-float flex flex-col items-center justify-center border border-white/10 overflow-hidden group cursor-pointer">
+                        <div class="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.05)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.05)_1px,transparent_1px)] bg-[size:20px_20px]"></div>
+                        
+                        <div class="relative z-10 text-center transform transition duration-500 group-hover:scale-110">
+                            <i class="fa-solid fa-tooth text-8xl text-white opacity-90 drop-shadow-[0_0_15px_rgba(255,255,255,0.5)]"></i>
+                            <div class="mt-8 glass-dark px-6 py-2 rounded-full inline-block border border-white/20">
+                                <p class="text-white text-sm font-medium tracking-wide flex items-center gap-2">
+                                    <i class="fa-solid fa-vr-cardboard text-mint"></i> 3D Dental Scan View
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="absolute top-8 left-8 glass-dark px-4 py-3 rounded-2xl flex items-center gap-3 backdrop-blur-md">
+                            <div class="w-2 h-2 rounded-full bg-mint animate-pulse"></div>
+                            <span class="text-white text-xs font-semibold">Real-time Render</span>
+                        </div>
+
+                        <div class="absolute bottom-8 right-8 glass-dark px-4 py-3 rounded-2xl flex items-center gap-3 backdrop-blur-md">
+                            <i class="fa-solid fa-microchip text-gold"></i>
+                            <span class="text-white text-xs font-semibold">AI Powered</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 bg-white relative z-10">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+                <span class="text-mint font-bold tracking-widest text-sm uppercase mb-2 block">Premium Treatments</span>
+                <h3 class="text-4xl font-serif font-bold text-slate mb-4">Precision Meets Luxury</h3>
+                <p class="text-gray-500">We utilize state-of-the-art medical technology to provide painless, highly accurate, and visually stunning dental transformations.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="group p-8 rounded-3xl bg-pearl border border-gray-100 hover:shadow-2xl hover:shadow-royal/10 transition-all duration-500 hover:-translate-y-2 relative overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-gradient-to-bl from-blue-100 to-transparent rounded-bl-full opacity-0 group-hover:opacity-100 transition duration-500"></div>
+                    <div class="w-14 h-14 rounded-2xl bg-white shadow-sm flex items-center justify-center text-royal text-2xl mb-6 border border-gray-100 relative z-10 group-hover:scale-110 transition duration-300">
+                        <i class="fa-solid fa-face-smile-beam"></i>
+                    </div>
+                    <h4 class="text-xl font-bold font-serif text-slate mb-3 relative z-10">3D Digital Smile Designing</h4>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-6 relative z-10">Visualize your perfect smile before treatment begins. We use high-res facial mapping to design bespoke veneers and crowns that perfectly match your features.</p>
+                    <a href="#" class="text-sm font-semibold text-royal flex items-center gap-2 group-hover:gap-3 transition-all relative z-10">
+                        Explore Treatment <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <div class="group p-8 rounded-3xl bg-royal border border-blue-800 shadow-xl shadow-royal/20 transition-all duration-500 hover:-translate-y-2 relative overflow-hidden" data-aos="fade-up" data-aos-delay="200">
+                    <div class="absolute top-0 right-0 w-40 h-40 bg-gradient-to-bl from-blue-600 to-transparent rounded-bl-full opacity-50"></div>
+                    <div class="w-14 h-14 rounded-2xl bg-blue-800 flex items-center justify-center text-white text-2xl mb-6 relative z-10 group-hover:scale-110 transition duration-300 border border-blue-700">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <h4 class="text-xl font-bold font-serif text-white mb-3 relative z-10">Robotic Implants</h4>
+                    <p class="text-blue-100 text-sm leading-relaxed mb-6 relative z-10">Experience the future of oral surgery. AI-guided robotic arms ensure microscopic precision for implant placement, resulting in faster healing and lifetime durability.</p>
+                    <a href="#" class="text-sm font-semibold text-mint flex items-center gap-2 group-hover:gap-3 transition-all relative z-10">
+                        Explore Treatment <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <div class="group p-8 rounded-3xl bg-pearl border border-gray-100 hover:shadow-2xl hover:shadow-mint/10 transition-all duration-500 hover:-translate-y-2 relative overflow-hidden" data-aos="fade-up" data-aos-delay="300">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-gradient-to-bl from-emerald-50 to-transparent rounded-bl-full opacity-0 group-hover:opacity-100 transition duration-500"></div>
+                    <div class="w-14 h-14 rounded-2xl bg-white shadow-sm flex items-center justify-center text-mint text-2xl mb-6 border border-gray-100 relative z-10 group-hover:scale-110 transition duration-300">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h4 class="text-xl font-bold font-serif text-slate mb-3 relative z-10">Laser Care Protocol</h4>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-6 relative z-10">Virtually painless gum treatments and deep cleanings. Our soft-tissue lasers eliminate bacteria quietly and efficiently without the need for traditional drills.</p>
+                    <a href="#" class="text-sm font-semibold text-mint flex items-center gap-2 group-hover:gap-3 transition-all relative z-10">
+                        Explore Treatment <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="technology" class="py-24 bg-slate relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <svg class="h-full w-full" xmlns="http://www.w3.org/2000/svg">
+                <defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M0 40L40 0H20L0 20M40 40V20L20 40" stroke="white" stroke-width="1" fill="none"/></pattern></defs>
+                <rect width="100%" height="100%" fill="url(#grid)"/>
+            </svg>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                
+                <div data-aos="fade-right">
+                    <div class="glass-dark rounded-3xl p-2 border border-gray-700 shadow-2xl relative">
+                        <div class="flex gap-2 px-4 py-3 border-b border-gray-700">
+                            <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                            <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                            <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-center mb-8">
+                                <h5 class="text-white font-medium text-sm"><i class="fa-solid fa-brain text-mint mr-2"></i> Smart AI Treatment Planner</h5>
+                                <span class="bg-mint/20 text-mint text-xs px-2 py-1 rounded">Active Analysis</span>
+                            </div>
+                            
+                            <div class="space-y-6">
+                                <div>
+                                    <div class="flex justify-between text-xs text-gray-400 mb-2">
+                                        <span>Maxillary Bone Density</span>
+                                        <span class="text-white">98%</span>
+                                    </div>
+                                    <div class="w-full bg-gray-800 rounded-full h-1.5">
+                                        <div class="bg-blue-500 h-1.5 rounded-full w-[98%]"></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="flex justify-between text-xs text-gray-400 mb-2">
+                                        <span>Gingival Health Index</span>
+                                        <span class="text-white">Optimal</span>
+                                    </div>
+                                    <div class="w-full bg-gray-800 rounded-full h-1.5">
+                                        <div class="bg-mint h-1.5 rounded-full w-[85%]"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mt-8 bg-gray-800/50 rounded-xl h-40 border border-gray-700 flex flex-col items-center justify-center relative overflow-hidden">
+                                <i class="fa-solid fa-spinner fa-spin text-3xl text-gray-500 mb-3"></i>
+                                <p class="text-xs text-gray-400">Generating Predictive Outcome Render...</p>
+                                <div class="absolute top-0 left-0 w-full h-0.5 bg-mint shadow-[0_0_10px_#10b981] animate-[float_2s_ease-in-out_infinite]"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div data-aos="fade-left">
+                    <span class="text-mint font-bold tracking-widest text-sm uppercase mb-2 block">Innovation</span>
+                    <h3 class="text-4xl font-serif font-bold text-white mb-6">Dentistry, Decoded by AI.</h3>
+                    <p class="text-gray-400 leading-relaxed mb-8">
+                        Remove the guesswork from your dental health. At Delmon Dental Center, our proprietary Smart AI Planner analyzes thousands of data points from your panoramic scans in seconds to map out the safest, most effective treatment timeline.
+                    </p>
+                    
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-blue-900/50 flex items-center justify-center text-mint flex-shrink-0 mt-1">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <div>
+                                <h5 class="text-white font-semibold mb-1">Zero-Radiation Diagnostics</h5>
+                                <p class="text-gray-400 text-sm">Our modern optical scanners completely eliminate harmful radiation while capturing microscopic details.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-blue-900/50 flex items-center justify-center text-mint flex-shrink-0 mt-1">
+                                <i class="fa-solid fa-clock-rotate-left"></i>
+                            </div>
+                            <div>
+                                <h5 class="text-white font-semibold mb-1">Predictive Time-Lapse</h5>
+                                <p class="text-gray-400 text-sm">Watch a digital simulation of how your teeth will shift and look months before the final result.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="py-24 bg-pearl relative">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+                <span class="text-mint font-bold tracking-widest text-sm uppercase mb-2 block">Patient Stories</span>
+                <h3 class="text-4xl font-serif font-bold text-slate mb-4">Smiles That Speak For Us</h3>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-3xl shadow-lg shadow-gray-200/50 border border-gray-50 relative mt-8 hover:-translate-y-2 transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="absolute -top-6 left-8 w-12 h-12 bg-royal rounded-full flex items-center justify-center text-white shadow-lg">
+                        <i class="fa-solid fa-quote-left"></i>
+                    </div>
+                    <div class="flex text-gold text-sm mb-4 mt-2">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-6 italic">"The clinic is absolutely breathtaking. Walking into Delmon Dental Center feels like entering a 5-star hotel. The robotic implant was entirely painless and surprisingly fast."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-gray-200 flex items-center justify-center font-bold text-gray-500 text-sm">FA</div>
+                        <div>
+                            <h6 class="text-slate font-bold text-sm">Faisal A.</h6>
+                            <p class="text-gray-400 text-xs">Verified Patient</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-lg shadow-gray-200/50 border border-gray-50 relative mt-8 hover:-translate-y-2 transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="absolute -top-6 left-8 w-12 h-12 bg-mint rounded-full flex items-center justify-center text-white shadow-lg">
+                        <i class="fa-solid fa-quote-left"></i>
+                    </div>
+                    <div class="flex text-gold text-sm mb-4 mt-2">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-6 italic">"I was always terrified of the dentist, but their laser care protocol changed everything. No drill noises, no pain, just a calm environment and an incredible new smile."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-gray-200 flex items-center justify-center font-bold text-gray-500 text-sm">SM</div>
+                        <div>
+                            <h6 class="text-slate font-bold text-sm">Sarah M.</h6>
+                            <p class="text-gray-400 text-xs">Verified Patient</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-lg shadow-gray-200/50 border border-gray-50 relative mt-8 hover:-translate-y-2 transition duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <div class="absolute -top-6 left-8 w-12 h-12 bg-royal rounded-full flex items-center justify-center text-white shadow-lg">
+                        <i class="fa-solid fa-quote-left"></i>
+                    </div>
+                    <div class="flex text-gold text-sm mb-4 mt-2">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-6 italic">"The 3D Smile Design blew my mind. They showed me exactly how my veneers would look on a screen before they even touched my teeth. Absolute perfection."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-gray-200 flex items-center justify-center font-bold text-gray-500 text-sm">KA</div>
+                        <div>
+                            <h6 class="text-slate font-bold text-sm">Khalid A.</h6>
+                            <p class="text-gray-400 text-xs">Verified Patient</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-slate pt-20 pb-10 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12 mb-16">
+                <div class="md:col-span-2">
+                    <a href="#" class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-royal to-mint flex items-center justify-center text-white shadow-lg">
+                            <i class="fa-solid fa-tooth text-xl"></i>
+                        </div>
+                        <div>
+                            <h2 class="font-serif font-bold text-xl tracking-wide text-white leading-tight">Delmon</h2>
+                            <p class="text-[10px] uppercase tracking-[0.2em] text-gray-400 font-semibold">Dental Center</p>
+                        </div>
+                    </a>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6 max-w-sm">
+                        Setting the new standard for luxury dental care in Bahrain. Where medical expertise meets technological artistry.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-white hover:bg-royal transition duration-300"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-white hover:bg-royal transition duration-300"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-white hover:bg-royal transition duration-300"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-semibold mb-6">Visit Us</h4>
+                    <ul class="space-y-4 text-sm text-gray-400">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot mt-1 text-mint"></i>
+                            <span>Budaiya Hwy, <br>Al Maqsha, Bahrain</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-mint"></i>
+                            <span>+973 17XX XXXX</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-envelope text-mint"></i>
+                            <span>info@delmondental.bh</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-semibold mb-6">Clinic Hours</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li class="flex justify-between border-b border-gray-800 pb-2">
+                            <span>Sat - Wed</span>
+                            <span class="text-white">9:00 AM - 8:00 PM</span>
+                        </li>
+                        <li class="flex justify-between border-b border-gray-800 pb-2">
+                            <span>Thursday</span>
+                            <span class="text-white">9:00 AM - 5:00 PM</span>
+                        </li>
+                        <li class="flex justify-between pt-1">
+                            <span>Friday</span>
+                            <span class="text-mint font-medium">Closed</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500">
+                <p>&copy; 2026 Delmon Dental Center. All Rights Reserved.</p>
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS animations
+        AOS.init({
+            once: true,
+            offset: 50,
+            duration: 800,
+            easing: 'ease-out-cubic',
+        });
+
+        // Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                navbar.classList.add('glass-nav', 'shadow-sm');
+                navbar.classList.remove('py-4');
+                navbar.classList.add('py-2');
+            } else {
+                navbar.classList.remove('glass-nav', 'shadow-sm');
+                navbar.classList.add('py-4');
+                navbar.classList.remove('py-2');
+            }
+        });
+    </script>
+</body>
+</html>
